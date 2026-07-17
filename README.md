@@ -135,4 +135,11 @@ Priority/
 
 ## License / credit
 
+
+
 Math and idea by the author. Human-made tool for personal prioritization and reflection.
+
+## to be added:
+
+- MCP connection for your AI agent
+- Scheduled Urgency and Importance change to your concurrent tasks.
